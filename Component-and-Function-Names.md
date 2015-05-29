@@ -29,9 +29,9 @@ reading | take a reading from a sensor | temperatureSensor.reading returns tempe
 
 Component (Name in Code) | turnOn & turnOff | isOn & isOff | flash | beep | reading
 -----|---------|---------|-------|-------|-------
-LED | yes | yes | yes | no | no
-toggleSwitch | no | yes | no | no | no
-button | no | yes | no | no | no
-buzzer | yes | yes | no | yes | no
-lightSensor | no | no | no | no | yes
-temperatureSensor | no | no | no | no | yes
+LED | yes | yes | yes | - | -
+toggleSwitch | - | yes | - | - | -
+button | - | yes | - | - | -
+buzzer | yes | yes | - | yes | -
+lightSensor | - | - | - | - | yes
+temperatureSensor | - | - | - | - | yes
