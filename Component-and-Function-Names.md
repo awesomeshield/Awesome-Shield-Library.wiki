@@ -23,7 +23,7 @@ isOn | check if a component is on | bool, `true` when on | -
 isOff | check if a component is off | bool, `true` when off | -
 flash | flash the LED | - | LED.flash(int duration, int R, int G, int B)
 beep | beep the buzzer | - | buzzer.beep(int duration, int frequency)
-reading | take a reading from a sensor | temperatureSensor.reading returns temperature in degrees celsius as a float; lightSensor.reading returns light level in lux as a double
+reading | take a reading from a sensor | temperatureSensor.reading returns temperature in degrees celsius as a float; lightSensor.reading returns light level in lux as a double | -
 
 # Which Functions Work With Which Components #
 
